@@ -65,3 +65,7 @@ frames and the transcript.
 downloading a speech model (466 MB, once, from huggingface.co).
 
 Tested on Windows 11. On macOS and Linux, FFmpeg must include the `whisper`, `ass` and `zscale` filters.
+
+## Licencja / License
+
+[MIT](LICENSE)
